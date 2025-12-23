@@ -1,0 +1,9 @@
+flask==3.0.0
+werkzeug==3.0.1
+SQLAlchemy==2.0.23
+pymysql==1.1.0
+cryptography==41.0.7
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+flasgger==0.9.7.1

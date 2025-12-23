@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+*.log
+.git
+.gitignore
+README.md
+QUICKSTART.md
+.zencoder/
+.zenflow/
