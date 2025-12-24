@@ -30,7 +30,7 @@ class DeviceService:
                 return False, None, "设备已禁用"
             
             if device.expire_time and datetime.now() > device.expire_time:
-                return False, None, "设备授权已过期"
+                return False, None, f"设备授权已过期 (过期时间: {device.expire_time}, 当前时间: {datetime.now().replace(microsecond=0)})"
             
             token = DeviceService.generate_token(device_fingerprint)
             
