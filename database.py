@@ -53,7 +53,7 @@ def get_db_session():
         session.rollback()
         raise
     finally:
-        session.close()
+        SessionLocal.remove()
 
 def init_database():
     create_database_if_not_exists()
